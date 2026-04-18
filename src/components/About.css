@@ -1,0 +1,14 @@
+/* src/components/About.css */
+
+.about {
+    background: url('https://source.unsplash.com/1600x900/?construction-site') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .about h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  

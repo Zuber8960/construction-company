@@ -1,0 +1,25 @@
+/* src/components/Services.css */
+
+.services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;color: #333;
+  }
+  
+  .service {
+    text-align: center;
+    margin: 20px;
+  }
+  
+  .service img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .service h3 {
+    margin-top: 10px;
+  }
+  
